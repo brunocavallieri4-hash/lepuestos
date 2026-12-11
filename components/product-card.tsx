@@ -1,0 +1,43 @@
+import Image from 'next/image'
+import Link from 'next/link'
+import { AddToQuoteButton } from '@/components/add-to-quote-button'
+import { AvailabilityBadge } from '@/components/availability-badge'
+import { compatLabel, getCategory, productImage, type Product } from '@/lib/catalog'
+
+export function ProductCard({ product }: { product: Product }) {
+  const category = getCategory(product.category)
+  return (
+    <article className="flex flex-col overflow-hidden rounded-lg border bg-card">
+      <Link href={`/repuesto/${product.slug}`} className="group relative block aspect-[4/3] bg-muted">
+        <Image
+          src={productImage(product) || '/placeholder.svg'}
+          alt={`${product.name} para ${compatLabel(product.compat[0])}`}
+          fill
+          sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+          className="object-cover transition-transform duration-300 group-hover:scale-105"
+        />
+        <span className="absolute top-3 left-3">
+          <AvailabilityBadge availability={product.availability} />
+        </span>
+      </Link>
+      <div className="flex flex-1 flex-col gap-3 p-4">
+        <div className="flex items-center justify-between gap-2 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+          <span>{category?.name}</span>
+          <span className="tabular-nums">{product.code}</span>
+        </div>
+        <h3 className="font-display text-xl leading-tight font-bold text-balance">
+          <Link href={`/repuesto/${product.slug}`} className="hover:text-primary">
+            {product.name}
+          </Link>
+        </h3>
+        <ul className="flex flex-col gap-1 text-sm leading-relaxed text-muted-foreground">
+          {product.compat.slice(0, 2).map((c) => (
+            <li key={`${c.brand}-${c.model}`}>{compatLabel(c)}</li>
+          ))}
+          {product.compat.length > 2 && <li>y {product.compat.length - 2} modelos más</li>}
+        </ul>
+        <AddToQuoteButton slug={product.slug} name={product.name} code={product.code} className="mt-auto" />
+      </div>
+    </article>
+  )
+}

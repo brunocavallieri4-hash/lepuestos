@@ -1,0 +1,29 @@
+import Link from 'next/link'
+import { ArrowRight } from 'lucide-react'
+import { ProductCard } from '@/components/product-card'
+import { products } from '@/lib/catalog'
+
+export function FeaturedProducts() {
+  const featured = products.filter((p) => p.availability === 'stock').slice(0, 6)
+  return (
+    <section aria-labelledby="destacados-title" className="mx-auto max-w-6xl px-4 py-16">
+      <div className="mb-8 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+        <div className="flex flex-col gap-2">
+          <h2 id="destacados-title" className="font-display text-4xl font-extrabold uppercase md:text-5xl">
+            En stock ahora
+          </h2>
+          <p className="leading-relaxed text-muted-foreground">Repuestos listos para despachar hoy.</p>
+        </div>
+        <Link href="/catalogo" className="flex items-center gap-2 font-semibold text-primary hover:underline">
+          Ver todo el catálogo
+          <ArrowRight className="size-4" aria-hidden="true" />
+        </Link>
+      </div>
+      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {featured.map((p) => (
+          <ProductCard key={p.slug} product={p} />
+        ))}
+      </div>
+    </section>
+  )
+}
