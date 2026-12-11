@@ -9,7 +9,8 @@ export function FeaturedProducts() {
     <section aria-labelledby="destacados-title" className="mx-auto max-w-6xl px-4 py-16">
       <div className="mb-8 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
         <div className="flex flex-col gap-2">
-          <h2 id="destacados-title" className="font-display text-4xl font-extrabold uppercase md:text-5xl">
+          <p className="eyebrow" aria-hidden="true">03 — Disponibles</p>
+          <h2 id="destacados-title" className="font-display text-5xl font-extrabold uppercase md:text-6xl">
             En stock ahora
           </h2>
           <p className="leading-relaxed text-muted-foreground">Repuestos listos para despachar hoy.</p>

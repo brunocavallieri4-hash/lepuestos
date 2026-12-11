@@ -1,6 +1,6 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
-import { Barlow, Barlow_Condensed } from 'next/font/google'
+import localFont from 'next/font/local'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 import { WhatsappFloat } from '@/components/whatsapp-float'
@@ -9,11 +9,20 @@ import { AttributionCapture } from '@/components/attribution-capture'
 import { site } from '@/lib/site'
 import './globals.css'
 
-const barlow = Barlow({ subsets: ['latin'], weight: ['400', '500', '600', '700'], variable: '--font-barlow' })
-const barlowCondensed = Barlow_Condensed({
-  subsets: ['latin'],
-  weight: ['600', '700', '800'],
-  variable: '--font-barlow-condensed',
+const display = localFont({
+  src: './fonts/BigShouldersDisplay.woff2',
+  weight: '100 900',
+  variable: '--font-display-face',
+  display: 'swap',
+})
+const sans = localFont({ src: './fonts/Manrope.woff2', weight: '200 800', variable: '--font-sans-face', display: 'swap' })
+const mono = localFont({
+  src: [
+    { path: './fonts/IBMPlexMono-400.woff2', weight: '400' },
+    { path: './fonts/IBMPlexMono-500.woff2', weight: '500' },
+  ],
+  variable: '--font-mono-face',
+  display: 'swap',
 })
 
 export const metadata: Metadata = {
@@ -60,7 +69,7 @@ const organizationJsonLd = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="es-AR" className={`${barlow.variable} ${barlowCondensed.variable} bg-background`}>
+    <html lang="es-AR" className={`${display.variable} ${sans.variable} ${mono.variable} bg-background`}>
       <body className="flex min-h-dvh flex-col antialiased">
         <script
           type="application/ld+json"

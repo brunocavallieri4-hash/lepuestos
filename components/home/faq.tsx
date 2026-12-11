@@ -38,7 +38,8 @@ export function Faq() {
   return (
     <section id="preguntas" aria-labelledby="faq-title" className="mx-auto max-w-3xl scroll-mt-20 px-4 py-16">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <h2 id="faq-title" className="mb-8 font-display text-4xl font-extrabold uppercase md:text-5xl">
+      <p className="eyebrow mb-3" aria-hidden="true">04 — Dudas</p>
+      <h2 id="faq-title" className="mb-8 font-display text-5xl font-extrabold uppercase md:text-6xl">
         Preguntas frecuentes
       </h2>
       <div className="flex flex-col divide-y border-y">

@@ -7,7 +7,8 @@ export function CategoryGrid() {
   return (
     <section aria-labelledby="categorias-title" className="mx-auto max-w-6xl px-4 py-16">
       <div className="mb-8 flex flex-col gap-2">
-        <h2 id="categorias-title" className="font-display text-4xl font-extrabold uppercase md:text-5xl">
+        <p className="eyebrow" aria-hidden="true">01 — Catálogo</p>
+        <h2 id="categorias-title" className="font-display text-5xl font-extrabold uppercase md:text-6xl">
           Categorías
         </h2>
         <p className="max-w-xl leading-relaxed text-muted-foreground">

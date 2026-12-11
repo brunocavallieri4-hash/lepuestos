@@ -1,3 +1,4 @@
+import { Guilloche } from '@/components/guilloche'
 import { site } from '@/lib/site'
 
 const steps = [
@@ -21,15 +22,17 @@ const steps = [
 
 export function HowItWorks() {
   return (
-    <section id="como-funciona" aria-labelledby="como-title" className="scroll-mt-20 bg-ink text-ink-foreground">
+    <section id="como-funciona" aria-labelledby="como-title" className="relative isolate scroll-mt-20 overflow-hidden bg-ink text-ink-foreground">
+      <Guilloche className="absolute -top-56 -right-56 -z-10 size-[560px] text-primary opacity-20" />
       <div className="mx-auto max-w-6xl px-4 py-16">
-        <h2 id="como-title" className="mb-10 font-display text-4xl font-extrabold uppercase md:text-5xl">
+        <p className="eyebrow mb-3" aria-hidden="true">02 — Proceso</p>
+        <h2 id="como-title" className="mb-10 font-display text-5xl font-extrabold uppercase md:text-6xl">
           Cómo funciona
         </h2>
         <ol className="grid gap-8 md:grid-cols-4">
           {steps.map((step, i) => (
             <li key={step.title} className="flex flex-col gap-3 border-t-2 border-primary pt-4">
-              <span className="font-display text-sm font-bold text-primary">Paso {i + 1}</span>
+              <span className="font-mono text-xs tracking-widest text-primary">PASO {String(i + 1).padStart(2, '0')}</span>
               <h3 className="font-display text-2xl font-bold uppercase">{step.title}</h3>
               <p className="leading-relaxed text-ink-foreground/70">{step.text}</p>
             </li>

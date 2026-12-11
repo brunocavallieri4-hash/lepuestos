@@ -5,8 +5,9 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
-  --font-sans: var(--font-barlow), 'Barlow', system-ui, sans-serif;
-  --font-display: var(--font-barlow-condensed), 'Barlow Condensed', system-ui, sans-serif;
+  --font-sans: var(--font-sans-face), system-ui, sans-serif;
+  --font-display: var(--font-display-face), 'Arial Narrow', system-ui, sans-serif;
+  --font-mono: var(--font-mono-face), ui-monospace, monospace;
   --color-ring: var(--ring);
   --color-input: var(--input);
   --color-border: var(--border);
@@ -21,6 +22,7 @@
   --color-secondary: var(--secondary);
   --color-primary-foreground: var(--primary-foreground);
   --color-primary: var(--primary);
+  --color-primary-deep: var(--primary-deep);
   --color-popover-foreground: var(--popover-foreground);
   --color-popover: var(--popover);
   --color-card-foreground: var(--card-foreground);
@@ -44,7 +46,7 @@
   --card-foreground: oklch(0.21 0.018 258);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.21 0.018 258);
-  --primary: oklch(0.55 0.21 27);
+  --primary: #e26517;
   --primary-foreground: oklch(0.99 0 0);
   --secondary: oklch(0.93 0.006 250);
   --secondary-foreground: oklch(0.21 0.018 258);
@@ -57,9 +59,10 @@
   --whatsapp: oklch(0.52 0.14 152);
   --whatsapp-foreground: oklch(0.99 0 0);
   --destructive: oklch(0.55 0.21 27);
+  --primary-deep: #b84c0d;
   --border: oklch(0.88 0.007 250);
   --input: oklch(0.84 0.008 250);
-  --ring: oklch(0.55 0.21 27);
+  --ring: #e26517;
   --radius: 0.5rem;
 }
 
@@ -70,4 +73,43 @@
   body {
     @apply bg-background text-foreground font-sans;
   }
+}
+
+/* Guilloché: motivo de líneas finas tomado del emblema LP */
+@keyframes guilloche-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.guilloche-spin {
+  animation: guilloche-spin 180s linear infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .guilloche-spin {
+    animation: none;
+  }
+}
+
+/* Etiqueta técnica tipo ficha de repuesto: "01 — Categorías" */
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.eyebrow::after {
+  content: '';
+  height: 1px;
+  width: 3rem;
+  background: currentColor;
+  opacity: 0.5;
+}
+
+h1.font-display,
+h2.font-display {
+  letter-spacing: 0.01em;
 }

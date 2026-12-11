@@ -23,7 +23,7 @@ export function ProductCard({ product }: { product: Product }) {
       <div className="flex flex-1 flex-col gap-3 p-4">
         <div className="flex items-center justify-between gap-2 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
           <span>{category?.name}</span>
-          <span className="tabular-nums">{product.code}</span>
+          <span className="font-mono tabular-nums">{product.code}</span>
         </div>
         <h3 className="font-display text-xl leading-tight font-bold text-balance">
           <Link href={`/repuesto/${product.slug}`} className="hover:text-primary">
