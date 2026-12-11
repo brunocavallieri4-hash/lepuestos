@@ -17,7 +17,7 @@ export function TrustSection() {
         <ul className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
           {items.map(({ icon: Icon, title, text }) => (
             <li key={title} className="flex flex-col gap-3">
-              <Icon className="size-6 text-primary" aria-hidden="true" />
+              <Icon className="size-6 text-ink" aria-hidden="true" />
               <h3 className="font-display text-xl font-bold uppercase">{title}</h3>
               <p className="leading-relaxed text-muted-foreground">{text}</p>
             </li>

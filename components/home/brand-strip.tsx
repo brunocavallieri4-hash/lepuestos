@@ -13,7 +13,7 @@ export function BrandStrip() {
             <li key={b.slug}>
               <Link
                 href={`/catalogo?marca=${b.slug}`}
-                className="flex h-14 items-center justify-center rounded-md border font-display text-xl font-bold uppercase tracking-wide transition-colors hover:border-primary hover:text-primary"
+                className="flex h-14 items-center justify-center rounded-md border font-display text-xl font-bold uppercase tracking-wide transition-colors hover:border-ink hover:text-ink"
               >
                 {b.name}
               </Link>

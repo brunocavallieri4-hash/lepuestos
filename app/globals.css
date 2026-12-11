@@ -30,6 +30,7 @@
   --color-foreground: var(--foreground);
   --color-background: var(--background);
   --color-ink: var(--ink);
+  --color-ink-deep: var(--ink-deep);
   --color-ink-foreground: var(--ink-foreground);
   --radius-sm: calc(var(--radius) * 0.6);
   --radius-md: calc(var(--radius) * 0.8);
@@ -40,29 +41,32 @@
 
 :root {
   color-scheme: light;
-  --background: oklch(0.975 0.003 250);
-  --foreground: oklch(0.21 0.018 258);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.21 0.018 258);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.21 0.018 258);
-  --primary: #e26517;
-  --primary-foreground: oklch(0.99 0 0);
-  --secondary: oklch(0.93 0.006 250);
-  --secondary-foreground: oklch(0.21 0.018 258);
-  --muted: oklch(0.94 0.005 250);
-  --muted-foreground: oklch(0.47 0.016 258);
-  --accent: oklch(0.94 0.005 250);
-  --accent-foreground: oklch(0.21 0.018 258);
-  --ink: oklch(0.21 0.018 258);
-  --ink-foreground: oklch(0.975 0.003 250);
+  /* Paleta: blanco de base, rojo de marca (secundario), amarillo para resaltar y comprar */
+  --background: #ffffff;
+  --foreground: #1c1917;
+  --card: #ffffff;
+  --card-foreground: #1c1917;
+  --popover: #ffffff;
+  --popover-foreground: #1c1917;
+  --primary: #ffc20e;
+  --primary-foreground: #1c1917;
+  --primary-deep: #e0a800;
+  --secondary: #f3f2f1;
+  --secondary-foreground: #1c1917;
+  --muted: #f5f5f4;
+  --muted-foreground: #57534e;
+  --accent: #f5f5f4;
+  --accent-foreground: #1c1917;
+  /* "ink" = rojo de marca: superficies fuertes (hero, footer, secciones destacadas) */
+  --ink: #c1121f;
+  --ink-deep: #8e0b16;
+  --ink-foreground: #ffffff;
   --whatsapp: oklch(0.52 0.14 152);
   --whatsapp-foreground: oklch(0.99 0 0);
-  --destructive: oklch(0.55 0.21 27);
-  --primary-deep: #b84c0d;
-  --border: oklch(0.88 0.007 250);
-  --input: oklch(0.84 0.008 250);
-  --ring: #e26517;
+  --destructive: #c1121f;
+  --border: #e7e5e4;
+  --input: #d6d3d1;
+  --ring: #c1121f;
   --radius: 0.5rem;
 }
 
@@ -91,12 +95,13 @@
 }
 
 /* Etiqueta técnica tipo ficha de repuesto: "01 — Categorías" */
+@layer components {
 .eyebrow {
   font-family: var(--font-mono);
   font-size: 0.75rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--primary);
+  color: var(--ink);
   display: flex;
   align-items: center;
   gap: 0.75rem;
@@ -107,6 +112,7 @@
   width: 3rem;
   background: currentColor;
   opacity: 0.5;
+}
 }
 
 h1.font-display,

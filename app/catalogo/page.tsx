@@ -82,7 +82,7 @@ export default async function CatalogPage({ searchParams }: { searchParams: Sear
       {results.length > 0 && (
         <p className="text-sm text-muted-foreground">
           ¿No está lo que buscás?{' '}
-          <Link href="/no-encontre" className="font-semibold text-primary hover:underline">
+          <Link href="/no-encontre" className="font-semibold text-ink hover:underline">
             Avisanos y lo conseguimos
           </Link>
           .

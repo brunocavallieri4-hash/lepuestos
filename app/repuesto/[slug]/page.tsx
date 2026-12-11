@@ -91,7 +91,7 @@ export default async function ProductPage({ params }: { params: Params }) {
                 <li key={`${c.brand}-${c.model}`} className="px-4 py-3">
                   <Link
                     href={`/catalogo?marca=${c.brand}&modelo=${c.model}`}
-                    className="font-medium hover:text-primary"
+                    className="font-medium hover:text-ink"
                   >
                     {compatLabel(c)}
                   </Link>

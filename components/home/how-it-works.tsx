@@ -23,9 +23,9 @@ const steps = [
 export function HowItWorks() {
   return (
     <section id="como-funciona" aria-labelledby="como-title" className="relative isolate scroll-mt-20 overflow-hidden bg-ink text-ink-foreground">
-      <Guilloche className="absolute -top-56 -right-56 -z-10 size-[560px] text-primary opacity-20" />
+      <Guilloche className="absolute -top-56 -right-56 -z-10 size-[560px] text-white opacity-15" />
       <div className="mx-auto max-w-6xl px-4 py-16">
-        <p className="eyebrow mb-3" aria-hidden="true">02 — Proceso</p>
+        <p className="eyebrow mb-3 text-primary" aria-hidden="true">02 — Proceso</p>
         <h2 id="como-title" className="mb-10 font-display text-5xl font-extrabold uppercase md:text-6xl">
           Cómo funciona
         </h2>

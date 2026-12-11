@@ -5,7 +5,7 @@ import { Guilloche } from '@/components/guilloche'
 
 export function HomeHero() {
   return (
-    <section className="relative isolate overflow-hidden bg-ink text-ink-foreground">
+    <section className="relative isolate overflow-hidden bg-ink-deep text-ink-foreground">
       <Image
         src="/images/hero.png"
         alt=""
@@ -17,13 +17,13 @@ export function HomeHero() {
       {/* Degradé a tinta (no a blanco): la foto se funde en el fondo oscuro */}
       <div
         aria-hidden="true"
-        className="absolute inset-0 -z-10 bg-ink/85 md:bg-transparent md:bg-[linear-gradient(90deg,var(--ink)_0%,color-mix(in_oklch,var(--ink)_88%,transparent)_38%,color-mix(in_oklch,var(--ink)_45%,transparent)_70%,color-mix(in_oklch,var(--ink)_25%,transparent)_100%)]"
+        className="absolute inset-0 -z-10 bg-ink-deep/85 md:bg-transparent md:bg-[linear-gradient(90deg,var(--ink-deep)_0%,color-mix(in_oklch,var(--ink)_90%,transparent)_40%,color-mix(in_oklch,var(--ink)_55%,transparent)_72%,color-mix(in_oklch,var(--ink)_30%,transparent)_100%)]"
       />
       <div
         aria-hidden="true"
-        className="absolute inset-x-0 bottom-0 -z-10 h-40 bg-gradient-to-t from-ink to-transparent"
+        className="absolute inset-x-0 bottom-0 -z-10 h-40 bg-gradient-to-t from-ink-deep/80 to-transparent"
       />
-      <Guilloche spin className="absolute top-1/2 -left-48 -z-10 size-[760px] -translate-y-1/2 text-primary opacity-30" />
+      <Guilloche spin className="absolute top-1/2 -left-48 -z-10 size-[760px] -translate-y-1/2 text-primary opacity-25" />
 
       <div className="relative mx-auto grid max-w-6xl gap-10 px-4 py-14 md:py-24 lg:grid-cols-2 lg:items-center">
         <div className="flex flex-col gap-6">

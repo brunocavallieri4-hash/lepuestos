@@ -90,7 +90,7 @@ export function QuoteView() {
           )}
           Enviar por {sent.channel === 'whatsapp' ? 'WhatsApp' : 'email'}
         </a>
-        <Link href="/catalogo" className="font-semibold text-primary hover:underline">
+        <Link href="/catalogo" className="font-semibold text-ink hover:underline">
           Seguir buscando repuestos
         </Link>
       </div>
@@ -125,7 +125,7 @@ export function QuoteView() {
             <li key={item.slug} className="flex flex-col gap-3 p-4">
               <div className="flex items-start justify-between gap-3">
                 <div>
-                  <Link href={`/repuesto/${item.slug}`} className="font-semibold leading-snug hover:text-primary">
+                  <Link href={`/repuesto/${item.slug}`} className="font-semibold leading-snug hover:text-ink">
                     {item.name}
                   </Link>
                   <p className="text-sm tabular-nums text-muted-foreground">{item.code}</p>
@@ -165,7 +165,7 @@ export function QuoteView() {
             </li>
           ))}
         </ul>
-        <Link href="/catalogo" className="text-sm font-semibold text-primary hover:underline">
+        <Link href="/catalogo" className="text-sm font-semibold text-ink hover:underline">
           + Agregar más repuestos
         </Link>
       </section>

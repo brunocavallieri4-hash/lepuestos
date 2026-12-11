@@ -52,18 +52,18 @@ export function SiteHeader() {
               href={vehicleHref}
               className="hidden items-center gap-2 rounded-md border bg-card px-3 py-2 text-sm font-medium md:flex"
             >
-              <Car className="size-4 text-primary" aria-hidden="true" />
+              <Car className="size-4 text-ink" aria-hidden="true" />
               <span className="max-w-40 truncate">{vehicle.label}</span>
             </Link>
           )}
           <Link
             href="/cotizacion"
-            className="relative flex h-10 items-center gap-2 rounded-md bg-ink px-3 text-sm font-semibold text-ink-foreground transition-opacity hover:opacity-90"
+            className="relative flex h-10 items-center gap-2 rounded-md bg-primary px-3 text-sm font-bold text-primary-foreground transition-colors hover:bg-primary-deep"
           >
             <ClipboardList className="size-4" aria-hidden="true" />
             <span className="hidden sm:inline">Mi cotización</span>
             <span
-              className="flex min-w-5 items-center justify-center rounded-full bg-primary px-1.5 text-xs font-bold text-primary-foreground"
+              className="flex min-w-5 items-center justify-center rounded-full bg-ink px-1.5 text-xs font-bold text-ink-foreground"
               aria-label={`${count} repuestos en la lista`}
             >
               {count}
@@ -92,7 +92,7 @@ export function SiteHeader() {
                   onClick={() => setOpen(false)}
                   className="flex items-center gap-2 py-3 font-medium"
                 >
-                  <Car className="size-4 text-primary" aria-hidden="true" />
+                  <Car className="size-4 text-ink" aria-hidden="true" />
                   Mi vehículo: {vehicle.label}
                 </Link>
               </li>

@@ -15,7 +15,7 @@ export function FeaturedProducts() {
           </h2>
           <p className="leading-relaxed text-muted-foreground">Repuestos listos para despachar hoy.</p>
         </div>
-        <Link href="/catalogo" className="flex items-center gap-2 font-semibold text-primary hover:underline">
+        <Link href="/catalogo" className="flex items-center gap-2 font-semibold text-ink hover:underline">
           Ver todo el catálogo
           <ArrowRight className="size-4" aria-hidden="true" />
         </Link>

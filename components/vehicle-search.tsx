@@ -64,7 +64,7 @@ export function VehicleSearch({ initial, variant = 'hero' }: { initial?: Initial
       className={cn(
         'flex flex-col gap-4 rounded-lg',
         isHero
-          ? 'border border-white/10 border-t-2 border-t-primary bg-ink/75 p-5 text-ink-foreground shadow-2xl backdrop-blur-md md:p-6' : 'border bg-card p-4',
+          ? 'border border-white/10 border-t-2 border-t-primary bg-ink-deep/70 p-5 text-ink-foreground shadow-2xl backdrop-blur-md md:p-6' : 'border bg-card p-4',
       )}
     >
       <div className="flex gap-1 rounded-md bg-muted p-1 text-foreground" role="group" aria-label="Tipo de búsqueda">

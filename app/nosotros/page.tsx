@@ -39,7 +39,7 @@ export default function AboutPage() {
         <div className="flex flex-col gap-1">
           <dt className="text-sm font-semibold uppercase tracking-wider text-muted-foreground">Contacto</dt>
           <dd className="font-medium">
-            <a href={`mailto:${site.email}`} className="hover:text-primary">
+            <a href={`mailto:${site.email}`} className="hover:text-ink">
               {site.email}
             </a>
           </dd>
