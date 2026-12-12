@@ -9,7 +9,7 @@ const items = [
 
 export function TrustSection() {
   return (
-    <section aria-labelledby="confianza-title" className="border-y bg-card">
+    <section aria-labelledby="confianza-title" className="border-y bg-surface">
       <div className="mx-auto max-w-6xl px-4 py-16">
         <h2 id="confianza-title" className="sr-only">
           Por qué comprar en Lepuestos
@@ -17,7 +17,9 @@ export function TrustSection() {
         <ul className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
           {items.map(({ icon: Icon, title, text }) => (
             <li key={title} className="flex flex-col gap-3">
-              <Icon className="size-6 text-ink" aria-hidden="true" />
+              <span className="flex size-12 items-center justify-center rounded-full bg-primary">
+                <Icon className="size-6 text-ink" aria-hidden="true" />
+              </span>
               <h3 className="font-display text-xl font-bold uppercase">{title}</h3>
               <p className="leading-relaxed text-muted-foreground">{text}</p>
             </li>

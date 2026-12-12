@@ -64,7 +64,7 @@ export function VehicleSearch({ initial, variant = 'hero' }: { initial?: Initial
       className={cn(
         'flex flex-col gap-4 rounded-lg',
         isHero
-          ? 'border border-white/10 border-t-2 border-t-primary bg-ink-deep/70 p-5 text-ink-foreground shadow-2xl backdrop-blur-md md:p-6' : 'border bg-card p-4',
+          ? 'border border-t-4 border-t-ink bg-card p-5 shadow-xl shadow-black/5 md:p-6' : 'border bg-card p-4',
       )}
     >
       <div className="flex gap-1 rounded-md bg-muted p-1 text-foreground" role="group" aria-label="Tipo de búsqueda">
@@ -92,7 +92,7 @@ export function VehicleSearch({ initial, variant = 'hero' }: { initial?: Initial
       {mode === 'vehiculo' ? (
         <div className={cn('grid gap-3', isHero ? 'sm:grid-cols-3' : 'sm:grid-cols-2 lg:grid-cols-4')}>
           <label className="flex flex-col gap-1.5">
-            <span className={cn('text-xs font-semibold uppercase tracking-wider', isHero ? 'text-ink-foreground/70' : 'text-muted-foreground')}>
+            <span className={cn('text-xs font-semibold uppercase tracking-wider', 'text-muted-foreground')}>
               Marca
             </span>
             <select
@@ -113,7 +113,7 @@ export function VehicleSearch({ initial, variant = 'hero' }: { initial?: Initial
             </select>
           </label>
           <label className="flex flex-col gap-1.5">
-            <span className={cn('text-xs font-semibold uppercase tracking-wider', isHero ? 'text-ink-foreground/70' : 'text-muted-foreground')}>
+            <span className={cn('text-xs font-semibold uppercase tracking-wider', 'text-muted-foreground')}>
               Modelo
             </span>
             <select
@@ -135,7 +135,7 @@ export function VehicleSearch({ initial, variant = 'hero' }: { initial?: Initial
             </select>
           </label>
           <label className="flex flex-col gap-1.5">
-            <span className={cn('text-xs font-semibold uppercase tracking-wider', isHero ? 'text-ink-foreground/70' : 'text-muted-foreground')}>
+            <span className={cn('text-xs font-semibold uppercase tracking-wider', 'text-muted-foreground')}>
               Año
             </span>
             <select
@@ -172,7 +172,7 @@ export function VehicleSearch({ initial, variant = 'hero' }: { initial?: Initial
         </div>
       ) : (
         <label className="flex flex-col gap-1.5">
-          <span className={cn('text-xs font-semibold uppercase tracking-wider', isHero ? 'text-ink-foreground/70' : 'text-muted-foreground')}>
+          <span className={cn('text-xs font-semibold uppercase tracking-wider', 'text-muted-foreground')}>
             Nombre o código del repuesto
           </span>
           <input
@@ -187,7 +187,7 @@ export function VehicleSearch({ initial, variant = 'hero' }: { initial?: Initial
 
       <button
         type="submit"
-        className="flex h-12 items-center justify-center gap-2 rounded-md bg-primary px-6 font-display text-lg font-bold uppercase tracking-wide text-primary-foreground transition-opacity hover:opacity-90"
+        className="flex h-12 items-center justify-center gap-2 rounded-md bg-primary px-6 font-display text-lg font-bold uppercase tracking-wide text-primary-foreground transition-colors hover:bg-primary-deep"
       >
         <Search className="size-5" aria-hidden="true" />
         Buscar repuestos

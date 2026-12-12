@@ -7,7 +7,7 @@ import { compatLabel, getCategory, productImage, type Product } from '@/lib/cata
 export function ProductCard({ product }: { product: Product }) {
   const category = getCategory(product.category)
   return (
-    <article className="flex flex-col overflow-hidden rounded-lg border bg-card">
+    <article className="flex flex-col overflow-hidden rounded-xl border bg-card transition-shadow hover:shadow-lg hover:shadow-black/5">
       <Link href={`/repuesto/${product.slug}`} className="group relative block aspect-[4/3] bg-muted">
         <Image
           src={productImage(product) || '/placeholder.svg'}
@@ -25,7 +25,7 @@ export function ProductCard({ product }: { product: Product }) {
           <span>{category?.name}</span>
           <span className="font-mono tabular-nums">{product.code}</span>
         </div>
-        <h3 className="font-display text-xl leading-tight font-bold text-balance">
+        <h3 className="text-lg leading-snug font-bold text-balance">
           <Link href={`/repuesto/${product.slug}`} className="hover:text-ink">
             {product.name}
           </Link>

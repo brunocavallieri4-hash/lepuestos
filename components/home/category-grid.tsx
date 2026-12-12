@@ -29,9 +29,9 @@ export function CategoryGrid() {
                 sizes="(min-width: 768px) 25vw, 50vw"
                 className="object-cover transition-transform duration-300 group-hover:scale-105"
               />
-              <span className="relative mt-auto flex w-full items-center justify-between gap-2 bg-ink/90 px-4 py-3 text-ink-foreground">
+              <span className="relative m-3 mt-auto flex w-[calc(100%-1.5rem)] items-center justify-between gap-2 rounded-md bg-card/95 px-4 py-2.5 shadow-sm transition-colors group-hover:bg-primary">
                 <span className="font-display text-lg font-bold uppercase tracking-wide">{c.name}</span>
-                <ArrowUpRight className="size-5 text-primary" aria-hidden="true" />
+                <ArrowUpRight className="size-5 text-ink transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" />
               </span>
             </Link>
           </li>

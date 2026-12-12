@@ -29,6 +29,7 @@
   --color-card: var(--card);
   --color-foreground: var(--foreground);
   --color-background: var(--background);
+  --color-surface: var(--surface);
   --color-ink: var(--ink);
   --color-ink-deep: var(--ink-deep);
   --color-ink-foreground: var(--ink-foreground);
@@ -43,28 +44,29 @@
   color-scheme: light;
   /* Paleta: blanco de base, rojo de marca (secundario), amarillo para resaltar y comprar */
   --background: #ffffff;
+  --surface: #faf8f5;
   --foreground: #1c1917;
   --card: #ffffff;
   --card-foreground: #1c1917;
   --popover: #ffffff;
   --popover-foreground: #1c1917;
-  --primary: #ffc20e;
+  --primary: #ffc72c;
   --primary-foreground: #1c1917;
-  --primary-deep: #e0a800;
-  --secondary: #f3f2f1;
+  --primary-deep: #f2b600;
+  --secondary: #f4f1ec;
   --secondary-foreground: #1c1917;
-  --muted: #f5f5f4;
+  --muted: #f4f1ec;
   --muted-foreground: #57534e;
   --accent: #f5f5f4;
   --accent-foreground: #1c1917;
   /* "ink" = rojo de marca: superficies fuertes (hero, footer, secciones destacadas) */
-  --ink: #c1121f;
-  --ink-deep: #8e0b16;
+  --ink: #d0101e;
+  --ink-deep: #a10c18;
   --ink-foreground: #ffffff;
   --whatsapp: oklch(0.52 0.14 152);
   --whatsapp-foreground: oklch(0.99 0 0);
   --destructive: #c1121f;
-  --border: #e7e5e4;
+  --border: #ebe6df;
   --input: #d6d3d1;
   --ring: #c1121f;
   --radius: 0.5rem;
@@ -118,4 +120,12 @@
 h1.font-display,
 h2.font-display {
   letter-spacing: 0.01em;
+}
+
+/* Subrayado tipo resaltador amarillo */
+.highlight {
+  background-image: linear-gradient(transparent 60%, var(--primary) 60%, var(--primary) 90%, transparent 90%);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  padding: 0 0.08em;
 }
