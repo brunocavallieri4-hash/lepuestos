@@ -32,8 +32,8 @@ export const metadata: Metadata = {
     template: '%s | Lepuestos',
   },
   description:
-    'Paragolpes y repuestos de carrocería para BYD Song Pro, Haval H6 HEV y Haval Jolion. Importadora en Córdoba con envíos a toda Argentina. Pedí tu cotización por WhatsApp.',
-  keywords: ['repuestos autos chinos', 'paragolpes BYD Song Pro', 'paragolpes Haval H6', 'paragolpes Haval Jolion', 'repuestos BYD', 'repuestos Haval', 'Córdoba'],
+    'Paragolpes y repuestos de carrocería para BYD y Haval. Importadora en Córdoba con envíos a toda Argentina. Pedí tu cotización por WhatsApp.',
+  keywords: ['repuestos autos chinos', 'paragolpes BYD', 'paragolpes Haval', 'repuestos BYD', 'repuestos Haval', 'Córdoba'],
   openGraph: {
     type: 'website',
     locale: 'es_AR',

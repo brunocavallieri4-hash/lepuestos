@@ -20,7 +20,7 @@ export function HomeHero() {
             El repuesto de tu auto chino, <span className="highlight text-ink">sin vueltas.</span>
           </h1>
           <p className="max-w-lg text-lg leading-relaxed text-pretty text-muted-foreground">
-            Paragolpes, rejillas, molduras, soportes y tornillería para BYD Song Pro, Haval H6 HEV y Haval Jolion.
+            Paragolpes, rejillas, molduras, soportes y tornillería para BYD y Haval.
             Buscá por tu vehículo, armá tu lista y te cotizamos por WhatsApp.
           </p>
           <VehicleSearch />

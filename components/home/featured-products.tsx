@@ -17,7 +17,7 @@ export function FeaturedProducts() {
           <h2 id="destacados-title" className="font-display text-5xl font-extrabold uppercase md:text-6xl">
             Paragolpes
           </h2>
-          <p className="leading-relaxed text-muted-foreground">Delanteros y traseros para BYD Song Pro, Haval H6 HEV y Haval Jolion.</p>
+          <p className="leading-relaxed text-muted-foreground">Delanteros y traseros para BYD y Haval.</p>
         </div>
         <Link href="/catalogo" className="flex items-center gap-2 font-semibold text-ink hover:underline">
           Ver todo el catálogo

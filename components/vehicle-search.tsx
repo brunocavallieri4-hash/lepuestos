@@ -179,7 +179,7 @@ export function VehicleSearch({ initial, variant = 'hero' }: { initial?: Initial
             type="search"
             value={q}
             onChange={(e) => setQ(e.target.value)}
-            placeholder="Ej: paragolpes Jolion, 2803123XKN03A"
+            placeholder="Ej: paragolpes delantero, 2803123XKN03A"
             className="h-12 w-full rounded-md border border-input bg-card px-3 text-base text-card-foreground placeholder:text-muted-foreground focus-visible:outline-2 focus-visible:outline-ring"
           />
         </label>
