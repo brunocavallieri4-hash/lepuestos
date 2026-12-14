@@ -6,7 +6,7 @@ import { MessageCircle } from 'lucide-react'
 import { AddToQuoteButton } from '@/components/add-to-quote-button'
 import { AvailabilityBadge } from '@/components/availability-badge'
 import { ProductCard } from '@/components/product-card'
-import { compatLabel, getCategory, getProduct, productImage, products, qualityLabel } from '@/lib/catalog'
+import { compatLabel, getCategory, getProduct, imageKindLabel, productImage, products, qualityLabel } from '@/lib/catalog'
 import { site, whatsappUrl } from '@/lib/site'
 
 type Params = Promise<{ slug: string }>
@@ -43,7 +43,7 @@ export default async function ProductPage({ params }: { params: Params }) {
     name: product.name,
     sku: product.code,
     description: product.description,
-    image: `${site.url}${productImage(product)}`,
+    image: productImage(product).startsWith("http") ? productImage(product) : `${site.url}${productImage(product)}`,
     category: category?.name,
     brand: { '@type': 'Brand', name: 'Lepuestos' },
   }
@@ -63,18 +63,20 @@ export default async function ProductPage({ params }: { params: Params }) {
       </nav>
 
       <div className="grid gap-8 lg:grid-cols-2">
-        <div className="relative aspect-[4/3] self-start overflow-hidden rounded-xl border bg-muted">
+        <div className="relative aspect-[4/3] self-start overflow-hidden rounded-xl border bg-white">
           <Image
             src={productImage(product) || '/placeholder.svg'}
             alt={`${product.name} para ${compatLabel(product.compat[0])}`}
             fill
             priority
             sizes="(min-width: 1024px) 50vw, 100vw"
-            className="object-cover"
+            className="object-contain p-4"
           />
-          <span className="absolute right-3 bottom-3 rounded bg-card/85 px-2 py-1 font-mono text-[11px] uppercase tracking-wider text-muted-foreground">
-            Imagen ilustrativa
-          </span>
+          {imageKindLabel[product.imageKind] && (
+            <span className="absolute right-3 bottom-3 rounded bg-muted/90 px-2 py-1 font-mono text-[11px] uppercase tracking-wider text-muted-foreground">
+              {imageKindLabel[product.imageKind]}
+            </span>
+          )}
         </div>
 
         <div className="flex flex-col gap-6">

@@ -20,14 +20,14 @@ export function CategoryGrid() {
           <li key={c.slug} className={i === 0 ? 'col-span-2 row-span-2' : ''}>
             <Link
               href={`/catalogo?categoria=${c.slug}`}
-              className="group relative flex h-full min-h-40 overflow-hidden rounded-lg bg-muted"
+              className="group relative flex h-full min-h-40 overflow-hidden rounded-lg border bg-white"
             >
               <Image
                 src={c.image || '/placeholder.svg'}
                 alt=""
                 fill
                 sizes="(min-width: 768px) 25vw, 50vw"
-                className="object-cover transition-transform duration-300 group-hover:scale-105"
+                className="object-contain p-3 pb-14 transition-transform duration-300 group-hover:scale-105"
               />
               <span className="relative m-3 mt-auto flex w-[calc(100%-1.5rem)] items-center justify-between gap-2 rounded-md bg-card/95 px-4 py-2.5 shadow-sm transition-colors group-hover:bg-primary">
                 <span className="font-display text-lg font-bold uppercase tracking-wide">{c.name}</span>

@@ -28,7 +28,7 @@ const faqs = [
   },
   {
     q: '¿Las fotos son de la pieza real?',
-    a: 'No: las imágenes del catálogo son ilustrativas del tipo de pieza. Si querés ver la pieza exacta antes de comprar, pedinos fotos por WhatsApp.',
+    a: 'La mayoría son fotos de la pieza exacta. Las marcadas como "Foto de referencia" muestran una pieza igual o muy similar (por ejemplo, la del otro lado). Si querés ver la pieza exacta antes de comprar, pedinos fotos por WhatsApp.',
   },
   {
     q: '¿Qué medios de pago aceptan?',
