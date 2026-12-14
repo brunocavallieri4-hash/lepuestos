@@ -20,8 +20,8 @@ export function HomeHero() {
             El repuesto de tu auto chino, <span className="highlight text-ink">sin vueltas.</span>
           </h1>
           <p className="max-w-lg text-lg leading-relaxed text-pretty text-muted-foreground">
-            Importamos repuestos para Chery, Geely, JAC, BAIC, Haval, Great Wall, DFSK y Lifan. Buscá por tu vehículo,
-            armá tu lista y te cotizamos por WhatsApp.
+            Paragolpes, rejillas, molduras, soportes y tornillería para BYD Song Pro, Haval H6 HEV y Haval Jolion.
+            Buscá por tu vehículo, armá tu lista y te cotizamos por WhatsApp.
           </p>
           <VehicleSearch />
         </div>

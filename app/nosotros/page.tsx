@@ -15,8 +15,8 @@ export default function AboutPage() {
           <h1 className="font-display text-5xl leading-none font-extrabold uppercase text-balance">Quiénes somos</h1>
           <p className="text-lg leading-relaxed text-muted-foreground">
             En Lepuestos nos especializamos en repuestos para vehículos de marcas chinas. Sabemos lo difícil que es
-            conseguir una pieza para un Chery, un Geely o un Haval, y por eso importamos directo para que tu auto no
-            quede parado.
+            conseguir una pieza de carrocería para un BYD o un Haval, y por eso importamos directo de fábrica para que
+            tu auto no quede parado.
           </p>
           <p className="leading-relaxed text-muted-foreground">
             Trabajamos con talleres y particulares de todo el país. Cotizamos cada pedido de forma personalizada, con

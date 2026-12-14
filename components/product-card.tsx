@@ -2,7 +2,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { AddToQuoteButton } from '@/components/add-to-quote-button'
 import { AvailabilityBadge } from '@/components/availability-badge'
-import { compatLabel, getCategory, productImage, type Product } from '@/lib/catalog'
+import { compatLabel, getCategory, productImage, qualityLabel, type Product } from '@/lib/catalog'
 
 export function ProductCard({ product }: { product: Product }) {
   const category = getCategory(product.category)
@@ -19,10 +19,15 @@ export function ProductCard({ product }: { product: Product }) {
         <span className="absolute top-3 left-3">
           <AvailabilityBadge availability={product.availability} />
         </span>
+        <span className="absolute right-2 bottom-2 rounded bg-card/80 px-1.5 py-0.5 font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
+          Ilustrativa
+        </span>
       </Link>
       <div className="flex flex-1 flex-col gap-3 p-4">
         <div className="flex items-center justify-between gap-2 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
-          <span>{category?.name}</span>
+          <span>
+            {category?.name} · {qualityLabel[product.quality]}
+          </span>
           <span className="font-mono tabular-nums">{product.code}</span>
         </div>
         <h3 className="text-lg leading-snug font-bold text-balance">

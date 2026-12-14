@@ -23,6 +23,14 @@ const faqs = [
     a: 'Completá el formulario de "No encontré mi repuesto" o mandanos una foto por WhatsApp. Si no lo tenemos, lo importamos.',
   },
   {
+    q: '¿Qué diferencia hay entre Original (OE) y Aftermarket?',
+    a: 'Original (OE) es la misma pieza que trae el auto de fábrica. Aftermarket es un reemplazo de otro fabricante con la misma forma y anclajes, a menor precio. En cada repuesto indicamos cuál es.',
+  },
+  {
+    q: '¿Las fotos son de la pieza real?',
+    a: 'No: las imágenes del catálogo son ilustrativas del tipo de pieza. Si querés ver la pieza exacta antes de comprar, pedinos fotos por WhatsApp.',
+  },
+  {
     q: '¿Qué medios de pago aceptan?',
     a: 'Transferencia bancaria, Mercado Pago y efectivo en retiro. Lo coordinamos junto con la cotización.',
   },

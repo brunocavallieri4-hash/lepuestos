@@ -6,7 +6,7 @@ import { MessageCircle } from 'lucide-react'
 import { AddToQuoteButton } from '@/components/add-to-quote-button'
 import { AvailabilityBadge } from '@/components/availability-badge'
 import { ProductCard } from '@/components/product-card'
-import { compatLabel, getCategory, getProduct, productImage, products } from '@/lib/catalog'
+import { compatLabel, getCategory, getProduct, productImage, products, qualityLabel } from '@/lib/catalog'
 import { site, whatsappUrl } from '@/lib/site'
 
 type Params = Promise<{ slug: string }>
@@ -63,7 +63,7 @@ export default async function ProductPage({ params }: { params: Params }) {
       </nav>
 
       <div className="grid gap-8 lg:grid-cols-2">
-        <div className="relative aspect-square overflow-hidden rounded-lg border bg-muted">
+        <div className="relative aspect-[4/3] self-start overflow-hidden rounded-xl border bg-muted">
           <Image
             src={productImage(product) || '/placeholder.svg'}
             alt={`${product.name} para ${compatLabel(product.compat[0])}`}
@@ -72,12 +72,16 @@ export default async function ProductPage({ params }: { params: Params }) {
             sizes="(min-width: 1024px) 50vw, 100vw"
             className="object-cover"
           />
+          <span className="absolute right-3 bottom-3 rounded bg-card/85 px-2 py-1 font-mono text-[11px] uppercase tracking-wider text-muted-foreground">
+            Imagen ilustrativa
+          </span>
         </div>
 
         <div className="flex flex-col gap-6">
           <div className="flex flex-wrap items-center gap-3">
             <AvailabilityBadge availability={product.availability} />
-            <span className="text-sm font-semibold tabular-nums text-muted-foreground">Código {product.code}</span>
+            <span className="rounded-md border px-2.5 py-0.5 text-xs font-semibold">{qualityLabel[product.quality]}</span>
+            <span className="font-mono text-sm tabular-nums text-muted-foreground">Cód. {product.code}</span>
           </div>
           <h1 className="font-display text-4xl leading-none font-extrabold uppercase text-balance md:text-5xl">
             {product.name}

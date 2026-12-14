@@ -57,7 +57,7 @@ export function ContactFields({
     { key: 'name', label: 'Nombre', type: 'text', autoComplete: 'name', placeholder: 'Tu nombre' },
     { key: 'whatsapp', label: 'WhatsApp', type: 'tel', autoComplete: 'tel', placeholder: '351 123 4567' },
     { key: 'email', label: 'Email', type: 'email', autoComplete: 'email', placeholder: 'vos@email.com' },
-    { key: 'vehicle', label: 'Vehículo (marca, modelo y año)', type: 'text', autoComplete: 'off', placeholder: 'Chery Tiggo 2 2019' },
+    { key: 'vehicle', label: 'Vehículo (marca, modelo y año)', type: 'text', autoComplete: 'off', placeholder: 'Haval Jolion 2023' },
   ] as const
 
   return (

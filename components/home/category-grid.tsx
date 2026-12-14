@@ -12,7 +12,7 @@ export function CategoryGrid() {
           Categorías
         </h2>
         <p className="max-w-xl leading-relaxed text-muted-foreground">
-          Las piezas de mayor rotación, siempre disponibles o a pedido.
+          Todo el paragolpes, de la carcasa al último clip.
         </p>
       </div>
       <ul className="grid grid-cols-2 gap-3 md:grid-cols-4">
